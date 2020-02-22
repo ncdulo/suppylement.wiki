@@ -11,7 +11,7 @@ User and developer documentation contained within! Feel free to contribute! Othe
 * User Guide
   * Overview
   * [Installation](https://github.com/ncdulo/suppylement/wiki/User-Guide:-Installation)
-  * General Use
+  * [General Use](https://github.com/ncdulo/suppylement/wiki/User-Guide:-General-Use)
     * List Mode
     * Log Mode
     * Edit Mode
