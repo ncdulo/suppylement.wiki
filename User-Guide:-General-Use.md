@@ -1,4 +1,4 @@
-# Usage
+# General Use
 Suppylement aims to be simple and intuitive to use. The full set of arguments
 has not be decided on or implemented yet but anything that is can be listed
 with the `-h` or `--help` argument. Some basic examples are listed below. Note
