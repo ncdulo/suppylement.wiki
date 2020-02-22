@@ -1,5 +1,5 @@
 # Suppylement Wiki
-User and developer documentation contained within! Feel free to contribute! Otherwise, this wiki serves as a central location for the Suppylement documentation. Much of it has yet to be written, but work is underway. This was the solution decided upon instead of utilizing a system like Sphix. That bit probably shouldn't even be mentioned here. I kind of just wanted to fill in some text.
+User and developer documentation contained within! Feel free to contribute! Otherwise, this wiki serves as a central location for the Suppylement documentation. Much of it has yet to be written, but work is underway. This was the solution decided upon instead of utilizing a system like Sphinx. That bit probably shouldn't even be mentioned here. I kind of just wanted to fill in some text.
 
 ### Table of Contents
 * General Information
