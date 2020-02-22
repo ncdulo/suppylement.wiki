@@ -52,4 +52,4 @@ deactivate
 sudo ln -sf /path/to/repo/bin/suppylement /usr/local/bin/suppylement
 ```
 
-#### Continued in [User Guide: Usage](FIX THIS LINK)
+#### Continued in [User Guide: Usage](https://github.com/ncdulo/suppylement/wiki/User-Guide:-General-Use)
