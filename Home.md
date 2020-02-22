@@ -1,8 +1,13 @@
 # Suppylement Wiki
-
-Quick & easy to use nutritional supplement tracking software. User and developer documentation contained within. Feel free to contribute!
+User and developer documentation contained within! Feel free to contribute! Otherwise, this wiki serves as a central location for the Suppylement documentation. Much of it has yet to be written, but work is underway. This was the solution decided upon instead of utilizing a system like Sphix. That bit probably shouldn't even be mentioned here. I kind of just wanted to fill in some text.
 
 ### Table of Contents
+* General Information
+  * [README.md](https://github.com/ncdulo/suppylement/blob/master/README.md)
+  * [LICENSE](https://github.com/ncdulo/suppylement/blob/master/LICENSE)
+  * [CONTRIBUTING.md](https://github.com/ncdulo/suppylement/blob/master/CONTRIBUTING.md)
+  * [CHANGELOG.md](https://github.com/ncdulo/suppylement/blob/master/CHANGELOG.md)
+* Development Goals/Roadmap
 * User Guide
   * Installation
   * General Use
@@ -13,5 +18,3 @@ Quick & easy to use nutritional supplement tracking software. User and developer
     * Statistics Mode
   * Configuration
 * Development Guide
-* Development Goals/Roadmap
-* Project docs (README, LICENSE, CONTRIBUTING, etc)
