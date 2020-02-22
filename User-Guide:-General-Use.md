@@ -29,3 +29,5 @@ suppylement stats
 # View full statistics
 suppylement stats --full
 ```
+
+#### Continued in [User Guide: List Mode](FIX THIS LINK)
