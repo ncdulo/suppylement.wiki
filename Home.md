@@ -9,7 +9,8 @@ User and developer documentation contained within! Feel free to contribute! Othe
   * [CHANGELOG.md](https://github.com/ncdulo/suppylement/blob/master/CHANGELOG.md)
 * Development Goals/Roadmap
 * User Guide
-  * Installation
+  * Overview
+  * [Installation](https://github.com/ncdulo/suppylement/wiki/User-Guide:-Installation)
   * General Use
     * List Mode
     * Log Mode
